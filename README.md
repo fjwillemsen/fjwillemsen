@@ -3,7 +3,7 @@ If this profile has you interested, be sure to visit [fjwillemsen.com](https://f
 
 <h3><img height="200" src="https://github-readme-stats-fast.vercel.app/api?username=fjwillemsen"><img height="200" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=fjwillemsen"></h3>
 
-<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/python-constraint?label=Python-Constraint%20downloads%20(PyPI)">
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/python-constraint2?label=Python-Constraint2%20downloads%20(PyPI)">
 <img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/kernel_tuner?label=Kernel%20Tuner%20downloads%20(PyPI)">
 <img alt="GitHub all releases" src="https://img.shields.io/github/downloads/fjwillemsen/NativeOverleaf/total?label=Native%20Overleaf%20downloads">
 
